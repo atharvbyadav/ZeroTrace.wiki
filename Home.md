@@ -33,7 +33,7 @@ It **proves** erasure.
 ./zerotrace erase --device test.img
 ./zerotrace sign --cert zerotrace_cert.json --key zt_priv.pem
 ./zerotrace verify --cert zerotrace_cert.json --key zt_pub.pem
-
+```
 
 ---
 
